@@ -3,6 +3,7 @@
 A personal expense tracker built with Next.js (App Router), TypeScript, MongoDB, NextAuth, Zod, Recharts.
 
 **Live demo:** https://ledgerly-kappa-bice.vercel.app/
+
 **Demo login:** `demo@ledgerly.app` / `Demo@1234`
 
 ## Features
