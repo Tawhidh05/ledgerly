@@ -23,7 +23,7 @@ A personal expense tracker built with Next.js (App Router), TypeScript, MongoDB,
 
 ## Tech stack
 
-Next.js 16 (App Router) · TypeScript · Tailwind CSS · MongoDB Atlas with Mongoose · NextAuth v4 (credentials) · bcryptjs · Zod · Recharts · Google Gemini (`@google/genai`)
+Next.js 16 (App Router) · TypeScript · Tailwind CSS · MongoDB Atlas with Mongoose · NextAuth v4 (credentials) · bcryptjs · Zod · Recharts · Google Gemini (`@google/genai`)[Is not implemented on the live project.]
 
 ## Authentication approach
 
